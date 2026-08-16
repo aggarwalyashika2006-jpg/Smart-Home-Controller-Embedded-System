@@ -1,0 +1,59 @@
+# ==========================================
+# Smart Home Controller - Git Ignore
+# ==========================================
+
+# Arduino IDE
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+*.lss
+*.sym
+
+# Arduino build/cache files
+build/
+build-*/
+.cache/
+*.tmp
+
+# Arduino IDE temporary files
+*.bak
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows temporary files
+*.lnk
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# PlatformIO
+.pio/
+.piolibdeps/
+.clangd
+
+# Python cache (if scripts are added later)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Simulation temporary files
+simulation/build/
+simulation/.cache/
+
+# Temporary logs
+*.
